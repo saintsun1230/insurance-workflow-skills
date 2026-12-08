@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "aliases": [
+    {
+      "pdf_font": "MicrosoftYaHei",
+      "ppt_family": "Microsoft YaHei",
+      "bold": false,
+      "evidence": {
+        "method": "实际fc-scan字体文件内部family/style/PostScript名，仅核别名，不用它证明渲染",
+        "file_sha256": "3084f1f88369af6bf9989c909024164d953d1e38d08734f05f28ef24b2f9d577",
+        "actual_scan": "Microsoft YaHei,微软雅黑\tRegular,Normal,obyčejné,Standard,Κανονικά,Normaali,Normál,Normale,Standaard,Normalny,Обычный,Normálne,Navadno,Arrunta\tMicrosoftYaHei\t0",
+        "source_font_basename": "msyh.ttc"
+      },
+      "ppt_family_names": [
+        "Microsoft YaHei",
+        "微软雅黑"
+      ]
+    },
+    {
+      "pdf_font": "MicrosoftYaHei-Bold",
+      "ppt_family": "Microsoft YaHei",
+      "bold": true,
+      "evidence": {
+        "method": "实际fc-scan字体文件内部family/style/PostScript名，仅核别名，不用它证明渲染",
+        "file_sha256": "519309b7ab0479c4dc3ace5e291de5a8702175be5586e165bc810267bd4619a5",
+        "actual_scan": "Microsoft YaHei,微软雅黑\tBold,Negreta,tučné,fed,Fett,Έντονα,Negrita,Lihavoitu,Gras,Félkövér,Grassetto,Vet,Halvfet,Pogrubiony,Negrito,Полужирный,Fet,Kalın,Krepko,Lodia\tMicrosoftYaHei-Bold\t0",
+        "source_font_basename": "msyhbd.ttc"
+      },
+      "ppt_family_names": [
+        "Microsoft YaHei",
+        "微软雅黑"
+      ]
+    },
+    {
+      "pdf_font": "Wingdings-Regular",
+      "ppt_family": "Wingdings",
+      "bold": false,
+      "evidence": {
+        "method": "实际fc-scan字体文件内部family/style/PostScript名，仅核别名，不用它证明渲染",
+        "file_sha256": "472858c86b3af58a8d46d96ac423f861717c8164a8104432eb92278bbf921a73",
+        "actual_scan": "Wingdings\tRegular\tWingdings-Regular\t0",
+        "source_font_basename": "Wingdings.ttf"
+      },
+      "ppt_family_names": [
+        "Wingdings"
+      ]
+    }
+  ]
+}

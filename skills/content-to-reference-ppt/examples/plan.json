@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "label": "TEST_ONLY 已认可页标题改字演示；认可只来自本模拟输入，不是真人验收",
+  "source": {
+    "path": "../assets/original-neutral-reference.pptx",
+    "sha256": "768319fdf2fb2a6d4decced1cbe3537ee3a629610978193921c3ca44ede505b1"
+  },
+  "slides": [
+    {
+      "source_page": 1,
+      "purpose": "只把既有标题换成交班主题，版式和其余文字、备注保持",
+      "edits": [
+        {
+          "shape_path": [
+            2
+          ],
+          "shape_id": 4,
+          "paragraph": 0,
+          "run": 0,
+          "expected": "先把事情说清楚",
+          "text": "交班先核对钥匙"
+        }
+      ],
+      "visible_required_terms": [
+        "交班先核对钥匙",
+        "再把页面做好看",
+        "一页只讲一件事。"
+      ],
+      "notes_required_terms": []
+    }
+  ]
+}
